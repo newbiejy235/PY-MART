@@ -88,7 +88,7 @@ while True:
 
     
     
-    # AI
+    
     elif(Pilihan == "bayar"):
         if not keranjang:
             print("Keranjang kosong, belanja dulu yuk!")
